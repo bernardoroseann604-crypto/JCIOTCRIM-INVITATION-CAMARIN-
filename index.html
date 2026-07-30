@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>7th Anniversary Church Invitation</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Background -->
+    <div class="background"></div>
+
+    <!-- ========================= -->
+    <!-- ENVELOPE SCREEN -->
+    <!-- ========================= -->
+    <section id="envelope-screen">
+
+        <div class="envelope-container">
+
+            <img
+                src="envelope-bg.jpg"
+                alt="Envelope"
+                class="envelope-image">
+
+            <button id="open-btn">
+                Tap to Open
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- INVITATION SCREEN -->
+    <!-- ========================= -->
+    <section id="invitation-screen">
+
+        <div class="invitation-container">
+
+            <img
+                src="invitation-bg.jpg"
+                alt="Invitation"
+                class="invitation-image">
+
+            <button id="continue-btn">
+                Continue
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- QUESTION POPUP -->
+    <!-- ========================= -->
+    <div id="question-popup">
+
+        <div class="popup-card">
+
+            <h2>
+                Will you celebrate with us?
+            </h2>
+
+            <div class="popup-buttons">
+
+                <button id="yes-btn">
+                    YES ❤️
+                </button>
+
+                <button id="no-btn">
+                    NO 😅
+                </button>
+
+            </div>
+
+            <p id="popup-message"></p>
+
+        </div>
+
+    </div>
+
+    <!-- ========================= -->
+    <!-- FINAL SCREEN -->
+    <!-- ========================= -->
+    <section id="final-screen">
+
+        <img
+            src="first invitation-bg.jpg"
+            alt="Final Invitation"
+            class="final-image">
+
+        <a
+            href="https://maps.app.goo.gl/mazBMU1FTra8naZV9"
+            target="_blank"
+            rel="noopener noreferrer"
+            id="location-btn">
+
+            📍 View Church Location
+
+        </a>
+
+    </section>
+
+    <!-- Confetti Canvas -->
+    <canvas id="confetti-canvas"></canvas>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>

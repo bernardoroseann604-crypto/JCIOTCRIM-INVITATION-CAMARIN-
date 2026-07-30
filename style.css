@@ -1,0 +1,308 @@
+/* =========================
+   RESET
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+
+    background:linear-gradient(
+        180deg,
+        #FFF8ED,
+        #FFE7C8,
+        #FFD6A5,
+        #F3B36A
+    );
+
+    min-height:100vh;
+    overflow-x:hidden;
+}
+
+/* =========================
+   BACKGROUND
+========================= */
+
+.background{
+    position:fixed;
+    inset:0;
+
+    background:
+    radial-gradient(circle at top,#ffffff55,transparent 60%);
+
+    z-index:-1;
+}
+
+/* =========================
+   ALL SECTIONS
+========================= */
+
+section{
+
+    width:100%;
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:25px;
+}
+
+/* Hide these first */
+
+#invitation-screen,
+#final-screen,
+#question-popup{
+
+    display:none;
+}
+
+/* =========================
+   ENVELOPE
+========================= */
+
+.envelope-container{
+
+    width:100%;
+    max-width:420px;
+
+    text-align:center;
+}
+
+.envelope-image{
+
+    width:100%;
+    display:block;
+
+    border-radius:24px;
+
+    box-shadow:0 20px 45px rgba(0,0,0,.25);
+}
+
+#open-btn{
+
+    margin-top:25px;
+
+    width:100%;
+
+    padding:16px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:#B56A2F;
+
+    color:white;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+#open-btn:hover{
+
+    transform:scale(1.05);
+}
+
+/* =========================
+   INVITATION
+========================= */
+
+.invitation-container{
+
+    width:100%;
+    max-width:420px;
+
+    text-align:center;
+}
+
+.invitation-image{
+
+    width:100%;
+
+    border-radius:24px;
+
+    box-shadow:0 20px 45px rgba(0,0,0,.25);
+}
+
+#continue-btn{
+
+    margin-top:20px;
+
+    width:100%;
+
+    padding:16px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:#B56A2F;
+
+    color:white;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+#continue-btn:hover{
+
+    transform:scale(1.05);
+}
+
+/* =========================
+   POPUP
+========================= */
+
+#question-popup{
+
+    position:fixed;
+
+    inset:0;
+
+    background:rgba(0,0,0,.55);
+
+    justify-content:center;
+    align-items:center;
+
+    z-index:999;
+}
+
+.popup-card{
+
+    width:90%;
+    max-width:360px;
+
+    background:white;
+
+    border-radius:25px;
+
+    padding:30px;
+
+    text-align:center;
+
+    box-shadow:0 20px 50px rgba(0,0,0,.25);
+}
+
+.popup-card h2{
+
+    color:#8B4513;
+
+    margin-bottom:25px;
+}
+
+.popup-buttons{
+
+    display:flex;
+
+    gap:15px;
+
+    justify-content:center;
+}
+
+#yes-btn,
+#no-btn{
+
+    border:none;
+
+    border-radius:40px;
+
+    padding:15px 25px;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+#yes-btn{
+
+    background:#B56A2F;
+
+    color:white;
+}
+
+#no-btn{
+
+    background:#EEEEEE;
+
+    color:#555;
+}
+
+#popup-message{
+
+    margin-top:20px;
+
+    color:#8B4513;
+
+    font-weight:bold;
+}
+
+/* =========================
+   FINAL SCREEN
+========================= */
+
+.final-image{
+
+    width:100%;
+    max-width:430px;
+
+    border-radius:24px;
+
+    box-shadow:0 20px 45px rgba(0,0,0,.25);
+}
+
+#location-btn{
+
+    display:inline-block;
+
+    margin-top:25px;
+
+    padding:16px 28px;
+
+    background:#B56A2F;
+
+    color:white;
+
+    border-radius:50px;
+
+    text-decoration:none;
+
+    font-weight:bold;
+
+    transition:.3s;
+}
+
+#location-btn:hover{
+
+    transform:translateY(-3px);
+}
+
+/* =========================
+   CONFETTI
+========================= */
+
+#confetti-canvas{
+
+    position:fixed;
+
+    inset:0;
+
+    pointer-events:none;
+
+    z-index:9999;
+}
